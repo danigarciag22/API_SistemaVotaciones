@@ -35,7 +35,7 @@ Es necesario tener un servidor de PostgreSQL corriendo. Configura la URL de cone
 export DATABASE_URL="postgresql://usuario:password@localhost:5432/votaciones"
 ```
 
-4. **Ejecutar la aplicación**:
+5. **Ejecutar la aplicación**:
 Inicia el servidor usando uvicorn:
 ```bash
 uvicorn main:app --reload
@@ -115,8 +115,6 @@ curl -X GET "http://localhost:8000/votes/"
 curl -X GET "http://localhost:8000/votes/statistics"
 ```
 La respuesta de este endpoint incluye la cantidad de personas que han votado y los votos con porcentaje para cada candidato.
-
-## Manejo de Reglas de Negocio
 
 
 ## Iniciar Docker
